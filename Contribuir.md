@@ -1,5 +1,3 @@
-# Contribuir
-
 Para contribuir nesta wiki, tenha em mente que:
 1. Quem abre a wiki, está buscando conhecimento
 2. Quem está buscando conhecimento, só o adquire com clareza
