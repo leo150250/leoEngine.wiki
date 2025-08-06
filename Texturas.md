@@ -28,4 +28,4 @@ Se a imagem da textura será dedicada pra uma única sprite, **não é necessár
 var novaSprite = new Sprite("imagens/personagem.png");
 ```
 
-Consulte a documentação de [Sprites](../Sprites) para mais informações sobre como as texturas são utilizadas na engine.
+Consulte a documentação de [Sprites](Sprites) para mais informações sobre como as texturas são utilizadas na engine.
